@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/* Basic reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f2ddad;
+    color: #443e3e;
+    padding: 20px;
+}
+
+/* Container */
+#site-container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Header */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+#title {
+    font-size: 1.4rem;
+    color: #443e3e;
+}
+
+#welcome-text {
+    font-size: 0.95rem;
+    color: #5a4e4e;
+}
+
+/* Card */
+.card {
+    display: flex;
+    gap: 18px;
+    background: #fff5da;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    margin-bottom: 14px;
+    align-items: center;
+}
+
+/* For registration and edit pages */
+.card2 {
+    display: inline-flex;
+    gap: 18px;
+    background: #fff5da;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+/* Edit page */
+#edit-main {
+    display: flex;
+}
+
+#edit-box {
+    flex: 1;
+}
+
+#form-title {
+    padding-bottom: 8px;
+}
+
+/* Login box */
+#login-main {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+#register-col-separate {
+    width: 50%;
+}
+
+/* Left image area (login page) */
+#login-left {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#login-image-box {
+    width: 100%;
+    text-align: center;
+}
+
+#login-image {
+    max-width: 100%;
+    border-radius: 16px;
+    display: block;
+}
+
+/* Right form area */
+#login-right {
+    width: 40%;
+}
+
+#login-form-box {
+    padding: 8px;
+}
+
+/* Add-top-section specific styling */
+#add-top-section {
+    align-items: center;
+}
+
+#add-top h2 {
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 6px;
+    font-size: 1.1rem;
+}
+
+/* Panels */
+.panel {
+    flex: 1;
+}
+
+/* Form */
+.form-row {
+    margin-bottom: 16px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #443e3e;
+}
+
+.form-input {
+    color: #443e3e;
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #e4d2a2;
+    font-size: 0.95rem;
+}
+
+::placeholder {
+  color: #9c9898;
+  opacity: 1;
+}
+
+/* Buttons */
+.btn {
+    font-family: 'Poppins', sans-serif;
+    display: inline-block;
+    padding: 8px 12px;
+    background: #6addf7;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn.link {
+    background: transparent;
+    color: #6addf7;
+    text-decoration: underline;
+    padding: 6px 10px;
+}
+
+#logout-button {
+    background: #e55d5d;
+}
+
+/* Table */
+#task-table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+#task-table th, #task-table td {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+    border: 1px solid #d7d8cc;
+}
+
+#task-table th {
+    text-align: center;
+}
+
+#th-id {
+    width: 75px;
+}
+
+#th-task {
+    text-align: left;
+    width: 400px;
+}
+
+#th-priority-status {
+    width: 100px;
+}
+
+#td-id {
+    text-align: left;
+}
+
+#td-task {
+    overflow-wrap: break-word;
+    text-align: left;
+}
+
+#td-badge {
+    text-align: center;
+}
+
+#td-actions {
+    text-align: center;
+}
+
+#no-task {
+    padding: 12px;
+    text-align: center;
+    color: #5f5858;
+}
+
+/* Badge design */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    min-width: 54px;
+    text-align: center;
+}
+
+.badge-id {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    min-width: 54px;
+    text-align: center;
+    background-color: #a5a4a4;
+}
+
+/* Colors for priorities */
+.priority-high {
+    background: #e55d5d; /* red */
+}
+
+.priority-medium {
+    background: #f1a732; /* orange */
+}
+
+.priority-low {
+    background: #ffd83d; /* yellow */
+    /* color: #222; */
+}
+
+.priority-na {
+    background: #c6e6ed; /* greyish blue */
+}
+
+/* Colors for status */
+.status-pending {
+    background: #4579c3;
+}
+
+.status-done {
+    background: #40d26e;
+}
+
+/* Actions */
+.action-link {
+    color: #6addf7;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.action-link:hover {
+    text-decoration: underline;
+}
+
+/* Message */
+.message {
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.message.error {
+    background: #ffecec;
+    color: #a33;
+}
+
+.message.success {
+    background: #e6ffed;
+    color: #197a38;
+}
+
+/* Footer */
+#site-footer {
+    margin-top: 14px;
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Small screens adjustments */
+@media (max-width: 720px)
+{
+
+.card {
+    flex-direction: column;
+}
+
+#login-left, #login-right {
+    width: 100%;
+}
+
+}
